@@ -1,0 +1,25 @@
+{
+  "records": 640378,
+  "companies": 564508,
+  "llps": 73841,
+  "fcrns": 2029,
+  "malformed": [
+    "U2001DDL1995PTC067683",
+    "U3410DDL2001PTC110644",
+    "U3691.DL1986PTC025643"
+  ],
+  "latestRegistration": "2026-08-05",
+  "downloadDate": null,
+  "sources": [
+    {
+      "file": "delhi.csv",
+      "bytes": 147034514,
+      "sha256": "71d24f84cac39cbe0a885b85c1c367799bdff8fba101cf8778309ec1f9debe3b"
+    },
+    {
+      "file": "rajasthan.csv",
+      "bytes": 36752780,
+      "sha256": "d8c668437f216543a4edb5271df83780d99d2e71b9a2f23e58b7a07bd8b94775"
+    }
+  ]
+}

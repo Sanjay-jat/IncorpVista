@@ -1,0 +1,3 @@
+{
+  "functions": { "api/lookup.ts": { "includeFiles": "data/{manifest.json,shards/**}" } }
+}

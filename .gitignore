@@ -1,0 +1,12 @@
+node_modules
+coverage
+data/raw
+*.csv
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Local Vercel configuration
+.vercel
