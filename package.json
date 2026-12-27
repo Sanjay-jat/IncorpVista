@@ -7,17 +7,34 @@
     "coverage": "vitest run --coverage",
     "typecheck": "tsc --noEmit",
     "build:data": "tsx scripts/build-data.ts",
-    "verify:data": "tsx scripts/verify-data.ts"
+    "verify:data": "tsx scripts/verify-data.ts",
+    "dev": "vite",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview"
   },
   "devDependencies": {
+    "@testing-library/dom": "^10.4.2",
+    "@testing-library/react": "^16.3.3",
     "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
     "@vitest/coverage-v8": "^5.1.2",
     "csv-parse": "^7.0.3",
+    "jsdom": "^31.3.0",
     "tsx": "^4.23.16",
     "typescript": "^7.1.2",
+    "vite": "^8.4.6",
     "vitest": "^5.1.2"
   },
-  "allowScripts": {
-    "esbuild@0.28.2": true
+  "dependencies": {
+    "@fontsource/afacad-flux": "^6.0.1",
+    "@fontsource/instrument-sans": "^6.0.0",
+    "@fontsource/spline-sans-mono": "^6.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "engines": {
+    "node": "22.x"
   }
 }

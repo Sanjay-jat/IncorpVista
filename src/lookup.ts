@@ -26,7 +26,7 @@ export function lookupKey(row: Row): string | null {
 
 function notesFor(row: Row, lookup: Lookup, record: DatasetRecord | null): string[] {
   if (lookup === "not-found") {
-    return ["Not in this dataset snapshot. RoC codes can change, so also search MCA by company name."];
+    return ["Not in this dataset snapshot. This does not affect the format result. Verify the entered identifier directly through the MCA portal."];
   }
   if (!record) return [];
   const notes: string[] = [];

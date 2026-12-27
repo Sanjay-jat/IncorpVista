@@ -40,7 +40,7 @@ describe("merge", () => {
   it("explains Not found without calling the ID invalid", async () => {
     const row = await run(CIN);
     expect(row).toMatchObject({ status: "valid", lookup: "not-found" });
-    expect(row.notes.join()).toMatch(/RoC codes can change/);
+    expect(row.notes.join()).toMatch(/Verify the entered identifier directly through the MCA portal/);
   });
 });
 
